@@ -1,0 +1,24 @@
+name: MyHub
+options:
+  bundleIdPrefix: local.myhub
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  MyHub:
+    type: application
+    platform: iOS
+    sources: [MyHub]
+    info:
+      path: MyHub/Info.plist
+      properties:
+        CFBundleDisplayName: MyHub
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.myhub.app
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: NO

@@ -1,0 +1,5 @@
+build/
+Payload/
+*.ipa
+MyHub.xcodeproj/
+.DS_Store
